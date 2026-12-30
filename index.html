@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Silvio Rodrigues — Sites pra negócios locais em Poços de Caldas</title>
-<meta name="description" content="Sou Silvio Rodrigues, programador em Poços de Caldas. Faço site pronto pra negócio local: serviços, preços, fotos, WhatsApp e redes sociais por R$49,90/mês, sem você precisar entender de tecnologia.">
+<meta name="description" content="Sou Silvio Rodrigues, programador em Poços de Caldas. Faço site pronto pra negócio local: serviços, preços, fotos, WhatsApp e redes sociais a partir de R$35,32/mês no plano de 365 dias, sem você precisar entender de tecnologia.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Silvio Rodrigues">
 <meta property="og:title" content="Silvio Rodrigues — Sites pra negócios locais">
-<meta property="og:description" content="Site pronto pra negócio local em Poços de Caldas: serviços, preços, fotos e botão de WhatsApp. R$49,90/mês, hospedagem e manutenção inclusas.">
+<meta property="og:description" content="Site pronto pra negócio local em Poços de Caldas: serviços, preços, fotos e botão de WhatsApp. Planos pré-pagos de 30, 180 ou 365 dias, sem setup e sem fidelidade.">
 <meta property="og:url" content="https://silviorodrigues98.github.io/">
 <meta property="og:image" content="https://github.com/silviorodrigues98.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23145c46'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
@@ -26,7 +26,7 @@ header{position:sticky;top:0;background:rgba(247,245,239,.94);backdrop-filter:bl
 .hero img{width:190px;height:190px;object-fit:cover;border-radius:24px;box-shadow:0 12px 32px rgba(20,60,45,.18)}
 h1{font-size:2.15rem;line-height:1.15;margin:.2em 0 .35em;letter-spacing:-.01em}
 .lead{font-size:1.13rem;color:var(--muted);max-width:34em}
-.price{font-size:1.6rem;font-weight:800;color:var(--green)}.price span{font-size:1rem;font-weight:600;color:var(--muted)}
+.plans{display:grid;gap:10px;margin:22px 0}.plan{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}.plan.featured{border:2px solid var(--green)}.plan b{display:block;font-size:1.35rem;color:var(--green)}.plan span{color:var(--muted)}.tag{display:inline-block;background:var(--green);color:#fff;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700;margin-bottom:6px}@media(min-width:760px){.plans{grid-template-columns:repeat(3,1fr)}}
 .note{color:var(--muted);font-size:.95rem}
 section{padding:30px 0}h2{font-size:1.55rem;margin:0 0 .5em}
 .grid{display:grid;gap:14px}
@@ -53,8 +53,12 @@ footer{border-top:1px solid var(--line);padding:22px 0 90px;color:var(--muted);f
 <div>
 <h1>Site pronto pro seu negócio, sem você precisar entender de tecnologia</h1>
 <p class="lead">Sou o Silvio, programador aqui de Poços de Caldas. Eu monto o site do seu negócio local com serviços, preços, fotos e botão de WhatsApp — e levo ele pronto até você, do mesmo jeito que o café chega na janela do carro: você só aproveita.</p>
-<p class="price">R$49,90<span>/mês</span></p>
-<p class="note">Sem custo alto de entrada. Hospedagem, manutenção e pequenas atualizações inclusas.</p>
+<div class="plans" aria-label="Planos pré-pagos">
+<div class="plan"><span>30 dias</span><b>R$49,90</b><span>para testar</span></div>
+<div class="plan featured"><span class="tag">Recomendado</span><span>180 dias</span><b>R$239,90</b><span>R$39,98/mês</span></div>
+<div class="plan"><span>365 dias</span><b>R$429,90</b><span>R$35,32/mês</span></div>
+</div>
+<p class="note">Pré-pago, sem setup e sem fidelidade. Hospedagem, manutenção e pequenas atualizações inclusas. Ao renovar, a validade soma aos dias que você ainda tem.</p>
 <p><a class="btn" href="https://wa.me/5535984164663?text=Ol%C3%A1%20Silvio!%20Quero%20um%20site%20para%20meu%20neg%C3%B3cio">Quero meu site</a></p>
 <p class="note">Chama no WhatsApp e me conta do seu negócio. Sem compromisso. Atendimento de segunda a sexta, das 8h às 17h.</p>
 </div>
@@ -66,8 +70,8 @@ footer{border-top:1px solid var(--line);padding:22px 0 90px;color:var(--muted);f
 <div class="grid">
 <div class="card"><h3>Sua vitrine online</h3><p>Serviços, preços, fotos, endereço e horários organizados e fáceis de ler no celular, num link só pra divulgar no Instagram e no WhatsApp.</p></div>
 <div class="card"><h3>Contato direto</h3><p>Botão de WhatsApp e redes sociais bem visíveis, pro cliente falar com você na hora, sem procurar.</p></div>
-<div class="card"><h3>Sem dor de cabeça</h3><p>Hospedagem, manutenção e pequenas atualizações de texto, preço e foto inclusas no valor mensal. Você não mexe em nada técnico.</p></div>
-<div class="card"><h3>Preço claro, sem surpresa</h3><p>Um valor mensal só: R$49,90. Você sabe exatamente o que está pagando — e o que não está.</p></div>
+<div class="card"><h3>Sem dor de cabeça</h3><p>Hospedagem, manutenção e pequenas atualizações de texto, preço e foto inclusas no plano. Você não mexe em nada técnico.</p></div>
+<div class="card"><h3>Preço claro, sem surpresa</h3><p>Você escolhe o prazo: 30 dias por R$49,90, 180 dias por R$239,90 ou 365 dias por R$429,90. Sem setup, sem dívida e sem fidelidade.</p></div>
 </div>
 </section>
 
@@ -114,10 +118,10 @@ footer{border-top:1px solid var(--line);padding:22px 0 90px;color:var(--muted);f
 <section>
 <h2>Perguntas frequentes</h2>
 <details><summary>Quanto tempo leva para o site ficar pronto?</summary><p>Depois que você me manda os serviços, preços e fotos, eu monto o site e te mostro para aprovar. Só publico depois do seu ok.</p></details>
-<details><summary>Como pago?</summary><p>São R$49,90 por mês, sem custo alto de entrada. A mensalidade cobre a hospedagem, a manutenção e as pequenas atualizações.</p></details>
-<details><summary>Posso cancelar?</summary><p>Pode. Sem fidelidade: você cancela quando quiser e o site fica no ar enquanto a mensalidade estiver em dia.</p></details>
+<details><summary>Como pago?</summary><p>É pré-pago, como recarga: 30 dias por R$49,90, 180 dias por R$239,90 (R$39,98/mês) ou 365 dias por R$429,90 (R$35,32/mês). Sem setup. Se renovar antes de vencer, os dias novos somam à validade que você ainda tem.</p></details>
+<details><summary>E se eu não renovar?</summary><p>Sem dívida e sem multa. Você tem 7 dias de tolerância depois do vencimento; se não renovar, o site sai do ar de forma neutra, sem aviso de cobrança para seus clientes. Se voltar depois, paga um novo período e seguimos.</p></details>
 <details><summary>Meu site aparece no Google?</summary><p>Com o tempo, um site no ar pode ser encontrado nas buscas — mas ninguém pode prometer posição no Google, e eu não prometo. O que eu entrego é um link profissional para você divulgar onde seus clientes já estão: Instagram, WhatsApp e indicações.</p></details>
-<details><summary>E se eu quiser mudar um preço ou uma foto?</summary><p>Me chama no WhatsApp que eu atualizo. Pequenas mudanças de texto, preço e foto estão inclusas na mensalidade.</p></details>
+<details><summary>E se eu quiser mudar um preço ou uma foto?</summary><p>Me chama no WhatsApp que eu atualizo. Pequenas mudanças de texto, preço e foto estão inclusas no plano.</p></details>
 </section>
 
 <div class="final">
